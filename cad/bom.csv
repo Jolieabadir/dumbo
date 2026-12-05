@@ -1,0 +1,39 @@
+Category,Item,Qty,Material/Spec,Source
+Printed,Spine frame,1,PLA (PETG for shell),print
+Purchased,BusLinker / TTL-USB debug board,1,-,kit
+Printed,Mantle shell,1,PLA (PETG for shell),print
+Printed,Ear fin,2,PLA (PETG for shell),print
+Purchased,Raspberry Pi 4B,1,-,kit
+Purchased,Hiwonder HTD-35H bus servo,8,-,kit
+Printed,Thigh U-bracket (2 plates + brace),4,PLA (PETG for shell),print
+Printed,Shank with lug + ankle,4,PLA (PETG for shell),print
+Printed,Crank arm,4,PLA (PETG for shell),print
+Printed,Pushrod,4,PLA (PETG for shell),print
+Printed,Caster sleeve + flange,4,PLA (PETG for shell),print
+Purchased,3 mm steel cross-pin + pull ring + clip,4,-,buy
+Printed,Caster arm (swept) + rod + ball cup,4,PLA (PETG for shell),print
+Purchased,Ovonic 3S 2200 mAh LiPo (XT60),1,-,kit
+Purchased,Ovonic 3S 650 mAh LiPo (XT30),1,-,kit
+Purchased,DC converter / 5 V regulator,1,-,kit
+Printed,Battery tray,1,PLA (PETG for shell),print
+Printed,Electronics deck,1,PLA (PETG for shell),print
+Purchased,Velcro strap 20 mm,1,-,buy
+Printed,Servo pod cage,4,PLA (PETG for shell),print
+Hardware,20 mm Delrin (POM) ball,4,steel/brass,buy
+Hardware,M2 heat-set insert,17,steel/brass,buy
+Hardware,M2 nylock nut,16,steel/brass,buy
+Hardware,M2 washer,96,steel/brass,buy
+Hardware,M2.5 heat-set insert,4,steel/brass,buy
+Hardware,M2.5 washer,4,steel/brass,buy
+Hardware,M2.5x8 SHCS,4,steel/brass,buy
+Hardware,M2x12 SHCS,25,steel/brass,kit
+Hardware,M2x8 SHCS,72,steel/brass,kit
+Hardware,M3 nylock nut,12,steel/brass,buy
+Hardware,M3 washer,12,steel/brass,buy
+Hardware,M3x12 shoulder bolt,8,steel/brass,buy
+Hardware,M3x60 shoulder bolt,4,steel/brass,buy
+Hardware,MR83ZZ bearing 3x8x4,16,steel/brass,buy
+Purchased,XT60 + XT30 plugs,2,-,kit
+Purchased,Micro SD card,1,-,kit
+Purchased,Servo daisy-chain leads 3-pin,8,-,with servos
+Purchased,18 AWG silicone wire (power harness),1,~0.5 m,buy

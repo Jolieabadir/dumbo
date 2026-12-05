@@ -1,0 +1,2308 @@
+{
+ "power": [
+  {
+   "pos": [
+    -29.0,
+    -60.5,
+    78.6
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "size": "M2.5",
+   "length": 8,
+   "insert": false,
+   "nut": true,
+   "part": "Pi -> deck standoff (nut in standoff top)"
+  },
+  {
+   "pos": [
+    -29.0,
+    -11.5,
+    78.6
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "size": "M2.5",
+   "length": 8,
+   "insert": false,
+   "nut": true,
+   "part": "Pi -> deck standoff (nut in standoff top)"
+  },
+  {
+   "pos": [
+    29.0,
+    -60.5,
+    78.6
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "size": "M2.5",
+   "length": 8,
+   "insert": false,
+   "nut": true,
+   "part": "Pi -> deck standoff (nut in standoff top)"
+  },
+  {
+   "pos": [
+    29.0,
+    -11.5,
+    78.6
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "size": "M2.5",
+   "length": 8,
+   "insert": false,
+   "nut": true,
+   "part": "Pi -> deck standoff (nut in standoff top)"
+  }
+ ],
+ "legs": [
+  {
+   "pos": [
+    91.8827168674502,
+    93.80441650807367,
+    49.57773013185699
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> hip horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    82.58023452600875,
+    90.41858983100201,
+    49.57773013185699
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> hip horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    83.45655095345109,
+    88.01093023430707,
+    59.139907958348054
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> hip horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    92.75903329489253,
+    91.39675691137873,
+    59.139907958348054
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> hip horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    111.37431615086199,
+    40.251687607841916,
+    34.30740647080827
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> assistant horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    102.07183380942054,
+    36.86586093077025,
+    34.30740647080827
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> assistant horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    102.94815023686287,
+    34.45820133407531,
+    43.86958429729933
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> assistant horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    112.25063257830432,
+    37.844028011146975,
+    43.86958429729933
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FL -> assistant horn",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    81.73419264515826,
+    110.67344142674628,
+    -68.9
+   ],
+   "axis": [
+    0.08852132690137686,
+    -0.24321034680169396,
+    0.9659258262890683
+   ],
+   "size": "M3",
+   "length": 25,
+   "insert": false,
+   "nut": true,
+   "washer": false,
+   "part": "foot FL -> ankle (M3x25 into trapped nylock)",
+   "owner": "Shank FL"
+  },
+  {
+   "pos": [
+    64.63243440605326,
+    89.43885300010243,
+    49.42293661793599
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FL -> horn",
+   "owner": "Crank FL"
+  },
+  {
+   "pos": [
+    55.32995206461182,
+    86.05302632303076,
+    49.42293661793599
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FL -> horn",
+   "owner": "Crank FL"
+  },
+  {
+   "pos": [
+    56.20626849205414,
+    83.64536672633582,
+    58.985114444427055
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FL -> horn",
+   "owner": "Crank FL"
+  },
+  {
+   "pos": [
+    65.50875083349558,
+    87.03119340340749,
+    58.98511444442706
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FL -> horn",
+   "owner": "Crank FL"
+  },
+  {
+   "pos": [
+    99.36973785746873,
+    111.73344037565941,
+    -11.469708177557862
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 60,
+   "insert": false,
+   "washer": false,
+   "nut": true,
+   "part": "knee FL axle (head sunk, nylock in pocket)",
+   "owner": "Thigh FL"
+  },
+  {
+   "pos": [
+    68.06774189043392,
+    109.87653960148587,
+    38.15701607626761
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "crank tip FL (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Crank FL"
+  },
+  {
+   "pos": [
+    64.74963055339886,
+    128.18500378543027,
+    -30.285771305347836
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "pushrod lug FL (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Shank FL"
+  },
+  {
+   "pos": [
+    91.8827168674502,
+    -93.80441650807367,
+    49.57773013185699
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> hip horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    82.58023452600875,
+    -90.41858983100201,
+    49.57773013185699
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> hip horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    83.45655095345109,
+    -88.01093023430707,
+    59.139907958348054
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> hip horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    92.75903329489253,
+    -91.39675691137873,
+    59.139907958348054
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> hip horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    111.37431615086199,
+    -40.251687607841916,
+    34.30740647080827
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> assistant horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    102.07183380942054,
+    -36.86586093077025,
+    34.30740647080827
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> assistant horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    102.94815023686287,
+    -34.45820133407531,
+    43.86958429729933
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> assistant horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    112.25063257830432,
+    -37.844028011146975,
+    43.86958429729933
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh FR -> assistant horn",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    81.73419264515826,
+    -110.67344142674628,
+    -68.9
+   ],
+   "axis": [
+    0.08852132690137686,
+    0.24321034680169396,
+    0.9659258262890683
+   ],
+   "size": "M3",
+   "length": 25,
+   "insert": false,
+   "nut": true,
+   "washer": false,
+   "part": "foot FR -> ankle (M3x25 into trapped nylock)",
+   "owner": "Shank FR"
+  },
+  {
+   "pos": [
+    64.63243440605326,
+    -89.43885300010243,
+    49.42293661793599
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FR -> horn",
+   "owner": "Crank FR"
+  },
+  {
+   "pos": [
+    55.32995206461182,
+    -86.05302632303076,
+    49.42293661793599
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FR -> horn",
+   "owner": "Crank FR"
+  },
+  {
+   "pos": [
+    56.20626849205414,
+    -83.64536672633582,
+    58.985114444427055
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FR -> horn",
+   "owner": "Crank FR"
+  },
+  {
+   "pos": [
+    65.50875083349558,
+    -87.03119340340749,
+    58.98511444442706
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank FR -> horn",
+   "owner": "Crank FR"
+  },
+  {
+   "pos": [
+    99.36973785746873,
+    -111.73344037565941,
+    -11.469708177557862
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 60,
+   "insert": false,
+   "washer": false,
+   "nut": true,
+   "part": "knee FR axle (head sunk, nylock in pocket)",
+   "owner": "Thigh FR"
+  },
+  {
+   "pos": [
+    68.06774189043392,
+    -109.87653960148587,
+    38.15701607626761
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "crank tip FR (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Crank FR"
+  },
+  {
+   "pos": [
+    64.74963055339886,
+    -128.18500378543027,
+    -30.285771305347836
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "pushrod lug FR (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Shank FR"
+  },
+  {
+   "pos": [
+    -91.8827168674502,
+    93.80441650807367,
+    49.57773013185699
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> hip horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -82.58023452600875,
+    90.41858983100201,
+    49.57773013185699
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> hip horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -83.45655095345109,
+    88.01093023430707,
+    59.139907958348054
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> hip horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -92.75903329489253,
+    91.39675691137873,
+    59.139907958348054
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> hip horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -111.37431615086199,
+    40.251687607841916,
+    34.30740647080827
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> assistant horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -102.07183380942054,
+    36.86586093077025,
+    34.30740647080827
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> assistant horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -102.94815023686287,
+    34.45820133407531,
+    43.86958429729933
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> assistant horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -112.25063257830432,
+    37.844028011146975,
+    43.86958429729933
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RL -> assistant horn",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -81.73419264515826,
+    110.67344142674628,
+    -68.9
+   ],
+   "axis": [
+    -0.08852132690137686,
+    -0.24321034680169396,
+    0.9659258262890683
+   ],
+   "size": "M3",
+   "length": 25,
+   "insert": false,
+   "nut": true,
+   "washer": false,
+   "part": "foot RL -> ankle (M3x25 into trapped nylock)",
+   "owner": "Shank RL"
+  },
+  {
+   "pos": [
+    -64.63243440605326,
+    89.43885300010243,
+    49.42293661793599
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RL -> horn",
+   "owner": "Crank RL"
+  },
+  {
+   "pos": [
+    -55.32995206461182,
+    86.05302632303076,
+    49.42293661793599
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RL -> horn",
+   "owner": "Crank RL"
+  },
+  {
+   "pos": [
+    -56.20626849205414,
+    83.64536672633582,
+    58.985114444427055
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RL -> horn",
+   "owner": "Crank RL"
+  },
+  {
+   "pos": [
+    -65.50875083349558,
+    87.03119340340749,
+    58.98511444442706
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RL -> horn",
+   "owner": "Crank RL"
+  },
+  {
+   "pos": [
+    -99.36973785746873,
+    111.73344037565941,
+    -11.469708177557862
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 60,
+   "insert": false,
+   "washer": false,
+   "nut": true,
+   "part": "knee RL axle (head sunk, nylock in pocket)",
+   "owner": "Thigh RL"
+  },
+  {
+   "pos": [
+    -68.06774189043392,
+    109.87653960148587,
+    38.15701607626761
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "crank tip RL (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Crank RL"
+  },
+  {
+   "pos": [
+    -64.74963055339886,
+    128.18500378543027,
+    -30.285771305347836
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "pushrod lug RL (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Shank RL"
+  },
+  {
+   "pos": [
+    -91.8827168674502,
+    -93.80441650807367,
+    49.57773013185699
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> hip horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -82.58023452600875,
+    -90.41858983100201,
+    49.57773013185699
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> hip horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -83.45655095345109,
+    -88.01093023430707,
+    59.139907958348054
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> hip horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -92.75903329489253,
+    -91.39675691137873,
+    59.139907958348054
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> hip horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -111.37431615086199,
+    -40.251687607841916,
+    34.30740647080827
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> assistant horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -102.07183380942054,
+    -36.86586093077025,
+    34.30740647080827
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> assistant horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -102.94815023686287,
+    -34.45820133407531,
+    43.86958429729933
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> assistant horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -112.25063257830432,
+    -37.844028011146975,
+    43.86958429729933
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "thigh RR -> assistant horn",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -81.73419264515826,
+    -110.67344142674628,
+    -68.9
+   ],
+   "axis": [
+    -0.08852132690137686,
+    0.24321034680169396,
+    0.9659258262890683
+   ],
+   "size": "M3",
+   "length": 25,
+   "insert": false,
+   "nut": true,
+   "washer": false,
+   "part": "foot RR -> ankle (M3x25 into trapped nylock)",
+   "owner": "Shank RR"
+  },
+  {
+   "pos": [
+    -64.63243440605326,
+    -89.43885300010243,
+    49.42293661793599
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RR -> horn",
+   "owner": "Crank RR"
+  },
+  {
+   "pos": [
+    -55.32995206461182,
+    -86.05302632303076,
+    49.42293661793599
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RR -> horn",
+   "owner": "Crank RR"
+  },
+  {
+   "pos": [
+    -56.20626849205414,
+    -83.64536672633582,
+    58.985114444427055
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RR -> horn",
+   "owner": "Crank RR"
+  },
+  {
+   "pos": [
+    -65.50875083349558,
+    -87.03119340340749,
+    58.98511444442706
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "kind": "horn screw",
+   "washer": false,
+   "length": 5,
+   "insert": false,
+   "part": "crank RR -> horn",
+   "owner": "Crank RR"
+  },
+  {
+   "pos": [
+    -99.36973785746873,
+    -111.73344037565941,
+    -11.469708177557862
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 60,
+   "insert": false,
+   "washer": false,
+   "nut": true,
+   "part": "knee RR axle (head sunk, nylock in pocket)",
+   "owner": "Thigh RR"
+  },
+  {
+   "pos": [
+    -68.06774189043392,
+    -109.87653960148587,
+    38.15701607626761
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "crank tip RR (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Crank RR"
+  },
+  {
+   "pos": [
+    -64.74963055339886,
+    -128.18500378543027,
+    -30.285771305347836
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "kind": "shoulder 4mm x 12",
+   "nut": true,
+   "washer": false,
+   "part": "pushrod lug RR (4x12 shoulder bolt into trapped nylock)",
+   "owner": "Shank RR"
+  }
+ ],
+ "frame": [
+  {
+   "pos": [
+    85.69920446073901,
+    74.39285078967832,
+    78.85122690723173
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    99.79459377252765,
+    79.52315293956336,
+    78.85122690723173
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    85.9749871297646,
+    76.5589485340167,
+    71.60678321006372
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    98.1909911999814,
+    81.0052103972504,
+    71.60678321006372
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    60.10075244708882,
+    65.48892042575524,
+    77.40233816779813
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    74.19614175887745,
+    70.61922257564028,
+    77.40233816779813
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    60.376535116114404,
+    67.65501817009361,
+    70.15789447063011
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    72.59253918633122,
+    72.10128003332731,
+    70.15789447063011
+   ],
+   "axis": [
+    0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    67.67277037397668,
+    18.750827122478682,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod FL flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    126.70440066494946,
+    45.55747229097945,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod FL flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    38.0,
+    62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner FL -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    20.0,
+    62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner FL -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    69.0,
+    4.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner FL -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    85.69920446073901,
+    -74.39285078967832,
+    78.85122690723173
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    99.79459377252765,
+    -79.52315293956336,
+    78.85122690723173
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    85.9749871297646,
+    -76.5589485340167,
+    71.60678321006372
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    98.1909911999814,
+    -81.0052103972504,
+    71.60678321006372
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    60.10075244708882,
+    -65.48892042575524,
+    77.40233816779813
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    74.19614175887745,
+    -70.61922257564028,
+    77.40233816779813
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    60.376535116114404,
+    -67.65501817009361,
+    70.15789447063011
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    72.59253918633122,
+    -72.10128003332731,
+    70.15789447063011
+   ],
+   "axis": [
+    0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod FR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    67.67277037397668,
+    -18.750827122478682,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod FR flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    126.70440066494946,
+    -45.55747229097945,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod FR flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    38.0,
+    -62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner FR -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    20.0,
+    -62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner FR -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    69.0,
+    -4.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner FR -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    -85.69920446073901,
+    74.39285078967832,
+    78.85122690723173
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -99.79459377252765,
+    79.52315293956336,
+    78.85122690723173
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -85.9749871297646,
+    76.5589485340167,
+    71.60678321006372
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -98.1909911999814,
+    81.0052103972504,
+    71.60678321006372
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -60.10075244708882,
+    65.48892042575524,
+    77.40233816779813
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -74.19614175887745,
+    70.61922257564028,
+    77.40233816779813
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -60.376535116114404,
+    67.65501817009361,
+    70.15789447063011
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -72.59253918633122,
+    72.10128003332731,
+    70.15789447063011
+   ],
+   "axis": [
+    -0.33036608954935215,
+    -0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RL horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -67.67277037397668,
+    18.750827122478682,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod RL flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    -126.70440066494946,
+    45.55747229097945,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod RL flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    -38.0,
+    62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner RL -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    -20.0,
+    62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner RL -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    -69.0,
+    4.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner RL -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    -85.69920446073901,
+    -74.39285078967832,
+    78.85122690723173
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -99.79459377252765,
+    -79.52315293956336,
+    78.85122690723173
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -85.9749871297646,
+    -76.5589485340167,
+    71.60678321006372
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -98.1909911999814,
+    -81.0052103972504,
+    71.60678321006372
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -60.10075244708882,
+    -65.48892042575524,
+    77.40233816779813
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -74.19614175887745,
+    -70.61922257564028,
+    77.40233816779813
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -60.376535116114404,
+    -67.65501817009361,
+    70.15789447063011
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -72.59253918633122,
+    -72.10128003332731,
+    70.15789447063011
+   ],
+   "axis": [
+    -0.33036608954935215,
+    0.9076733711903687,
+    -0.25881904510252074
+   ],
+   "size": "M2",
+   "length": 6,
+   "insert": false,
+   "part": "pod RR horn-face plate -> servo front mounting hole"
+  },
+  {
+   "pos": [
+    -67.67277037397668,
+    -18.750827122478682,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod RR flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    -126.70440066494946,
+    -45.55747229097945,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "pod RR flange -> frame (nylock on top)"
+  },
+  {
+   "pos": [
+    -38.0,
+    -62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner RR -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    -20.0,
+    -62.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner RR -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    -69.0,
+    -4.0,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "corner RR -> deck plate (nylock on top)"
+  },
+  {
+   "pos": [
+    110.0,
+    -5.0,
+    49.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "splice 0 -> corners (nylock on top)"
+  },
+  {
+   "pos": [
+    110.0,
+    5.0,
+    49.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "splice 0 -> corners (nylock on top)"
+  },
+  {
+   "pos": [
+    -110.0,
+    -5.0,
+    49.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "splice 1 -> corners (nylock on top)"
+  },
+  {
+   "pos": [
+    -110.0,
+    5.0,
+    49.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 12,
+   "insert": false,
+   "nut": true,
+   "part": "splice 1 -> corners (nylock on top)"
+  }
+ ],
+ "casters": [],
+ "mantle": [
+  {
+   "pos": [
+    135.2972304883098,
+    25.001919756903504,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "frame -> mantle boss (nut trap in boss)"
+  },
+  {
+   "pos": [
+    -135.29723048830976,
+    25.00191975690353,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "frame -> mantle boss (nut trap in boss)"
+  },
+  {
+   "pos": [
+    -135.2972304883098,
+    -25.001919756903508,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "frame -> mantle boss (nut trap in boss)"
+  },
+  {
+   "pos": [
+    135.2972304883098,
+    -25.001919756903497,
+    52.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "size": "M3",
+   "length": 16,
+   "insert": false,
+   "nut": true,
+   "part": "frame -> mantle boss (nut trap in boss)"
+  },
+  {
+   "pos": [
+    0.0,
+    136.85946907355307,
+    76.0
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "size": "M2",
+   "length": 12,
+   "insert": true,
+   "part": "hatch thumb screw",
+   "washer": false
+  }
+ ]
+}

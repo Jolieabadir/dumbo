@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+sim/out/
+pi/dumbo_calib*.json
+pi/dumbo_gaits.json
+pi/dumbo_poses.json
+pi/health_log.csv

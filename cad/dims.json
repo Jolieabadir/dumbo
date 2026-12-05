@@ -1,0 +1,28 @@
+{
+ "overall_mm": [
+  395.0,
+  490.0,
+  268.4
+ ],
+ "overall_min": [
+  -197.5,
+  -245.0,
+  -78.4
+ ],
+ "overall_max": [
+  197.5,
+  245.0,
+  190.0
+ ],
+ "mantle_L": 339.6,
+ "mantle_W": 267.8,
+ "mantle_rim_above_ground": 118.2,
+ "mantle_top_above_ground": 268.4,
+ "ear_span": 490.0,
+ "ear_top_above_ground": 266.7,
+ "caster_span_X": 395.0,
+ "caster_span_Y": 419.2,
+ "foot_span_X": 225.1,
+ "foot_span_Y": 247.8,
+ "hip_above_ground": 132.5
+}

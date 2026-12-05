@@ -1,0 +1,1932 @@
+{
+ "summary": {
+  "total_g": 1936.8,
+  "com_script_frame": [
+   -2.7,
+   0.8,
+   66.8
+  ],
+  "com_above_ground_mm": 145.2,
+  "by_category": {
+   "electronics/actuators": 782.0,
+   "shell (PETG)": 540.1,
+   "printed structure (PLA)": 459.3,
+   "metal hardware": 113.2,
+   "rubber/straps/cables": 42.2
+  },
+  "assumptions": {
+   "RHO_PRINT": 0.682,
+   "RHO_PETG_SHELL": 1.27,
+   "datasheet": {
+    "HTD-35H servo": 64.0,
+    "LiPo 3S 2200mAh": 138.0,
+    "LiPo 3S 650mAh": 59.0,
+    "Raspberry Pi 4B (STEP)": 46.0,
+    "BusLinker": 12.0,
+    "5V regulator": 15.0
+   }
+  }
+ },
+ "rows": [
+  [
+   "Mantle skin/mantle main",
+   "shell (PETG)",
+   246.8
+  ],
+  [
+   "LiPo 3S 2200mAh (servo)",
+   "electronics/actuators",
+   138.0
+  ],
+  [
+   "Mantle skin/mantle front cap",
+   "shell (PETG)",
+   103.7
+  ],
+  [
+   "Ear fin L/ear",
+   "shell (PETG)",
+   94.8
+  ],
+  [
+   "Ear fin R/ear",
+   "shell (PETG)",
+   94.8
+  ],
+  [
+   "Chassis/spine frame",
+   "printed structure (PLA)",
+   87.2
+  ],
+  [
+   "HTD-35H servo hip FL",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo crank FL",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo hip FR",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo crank FR",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo hip RL",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo crank RL",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo hip RR",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "HTD-35H servo crank RR",
+   "electronics/actuators",
+   64.0
+  ],
+  [
+   "LiPo 3S 650mAh (Pi)",
+   "electronics/actuators",
+   59.0
+  ],
+  [
+   "Raspberry Pi 4B (STEP)",
+   "electronics/actuators",
+   46.0
+  ],
+  [
+   "Battery tray/Body1",
+   "printed structure (PLA)",
+   24.7
+  ],
+  [
+   "Pod cage FL/cage",
+   "printed structure (PLA)",
+   22.2
+  ],
+  [
+   "Pod cage FR/cage",
+   "printed structure (PLA)",
+   22.2
+  ],
+  [
+   "Pod cage RL/cage",
+   "printed structure (PLA)",
+   22.2
+  ],
+  [
+   "Pod cage RR/cage",
+   "printed structure (PLA)",
+   22.2
+  ],
+  [
+   "Caster arm FL/arm",
+   "printed structure (PLA)",
+   16.4
+  ],
+  [
+   "Caster arm FR/arm",
+   "printed structure (PLA)",
+   16.4
+  ],
+  [
+   "Caster arm RL/arm",
+   "printed structure (PLA)",
+   16.4
+  ],
+  [
+   "Caster arm RR/arm",
+   "printed structure (PLA)",
+   16.4
+  ],
+  [
+   "Caster housing FL/sleeve",
+   "printed structure (PLA)",
+   16.3
+  ],
+  [
+   "Caster housing FR/sleeve",
+   "printed structure (PLA)",
+   16.3
+  ],
+  [
+   "Caster housing RL/sleeve",
+   "printed structure (PLA)",
+   16.3
+  ],
+  [
+   "Caster housing RR/sleeve",
+   "printed structure (PLA)",
+   16.3
+  ],
+  [
+   "5V regulator",
+   "electronics/actuators",
+   15.0
+  ],
+  [
+   "Electronics deck/deck",
+   "printed structure (PLA)",
+   15.0
+  ],
+  [
+   "BusLinker",
+   "electronics/actuators",
+   12.0
+  ],
+  [
+   "Thigh FL/thigh",
+   "printed structure (PLA)",
+   11.1
+  ],
+  [
+   "Thigh FR/thigh",
+   "printed structure (PLA)",
+   11.1
+  ],
+  [
+   "Thigh RL/thigh",
+   "printed structure (PLA)",
+   11.1
+  ],
+  [
+   "Thigh RR/thigh",
+   "printed structure (PLA)",
+   11.1
+  ],
+  [
+   "Shank FL/shank",
+   "printed structure (PLA)",
+   7.0
+  ],
+  [
+   "Shank FR/shank",
+   "printed structure (PLA)",
+   7.0
+  ],
+  [
+   "Shank RL/shank",
+   "printed structure (PLA)",
+   7.0
+  ],
+  [
+   "Shank RR/shank",
+   "printed structure (PLA)",
+   7.0
+  ],
+  [
+   "Caster arm FL/ball caster",
+   "rubber/straps/cables",
+   5.9
+  ],
+  [
+   "Caster arm FR/ball caster",
+   "rubber/straps/cables",
+   5.9
+  ],
+  [
+   "Caster arm RL/ball caster",
+   "rubber/straps/cables",
+   5.9
+  ],
+  [
+   "Caster arm RR/ball caster",
+   "rubber/straps/cables",
+   5.9
+  ],
+  [
+   "Thigh FL/HW M3x60 shoulder bolt #legs12",
+   "metal hardware",
+   3.8
+  ],
+  [
+   "Thigh FR/HW M3x60 shoulder bolt #legs27",
+   "metal hardware",
+   3.8
+  ],
+  [
+   "Thigh RL/HW M3x60 shoulder bolt #legs42",
+   "metal hardware",
+   3.8
+  ],
+  [
+   "Thigh RR/HW M3x60 shoulder bolt #legs57",
+   "metal hardware",
+   3.8
+  ],
+  [
+   "Battery hatch/hatch panel",
+   "printed structure (PLA)",
+   3.6
+  ],
+  [
+   "Caster arm FL/slide rod",
+   "printed structure (PLA)",
+   3.1
+  ],
+  [
+   "Caster arm FR/slide rod",
+   "printed structure (PLA)",
+   3.1
+  ],
+  [
+   "Caster arm RL/slide rod",
+   "printed structure (PLA)",
+   3.1
+  ],
+  [
+   "Caster arm RR/slide rod",
+   "printed structure (PLA)",
+   3.1
+  ],
+  [
+   "Shank FL/foot pad",
+   "rubber/straps/cables",
+   2.7
+  ],
+  [
+   "Shank FR/foot pad",
+   "rubber/straps/cables",
+   2.7
+  ],
+  [
+   "Shank RL/foot pad",
+   "rubber/straps/cables",
+   2.7
+  ],
+  [
+   "Shank RR/foot pad",
+   "rubber/straps/cables",
+   2.7
+  ],
+  [
+   "Crank FL/crank",
+   "printed structure (PLA)",
+   2.0
+  ],
+  [
+   "Crank FR/crank",
+   "printed structure (PLA)",
+   2.0
+  ],
+  [
+   "Crank RL/crank",
+   "printed structure (PLA)",
+   2.0
+  ],
+  [
+   "Crank RR/crank",
+   "printed structure (PLA)",
+   2.0
+  ],
+  [
+   "Battery straps/strap 0",
+   "rubber/straps/cables",
+   2.0
+  ],
+  [
+   "Battery straps/strap 1",
+   "rubber/straps/cables",
+   2.0
+  ],
+  [
+   "Caster lock FL/lock pin 3x32",
+   "metal hardware",
+   1.8
+  ],
+  [
+   "Caster lock FR/lock pin 3x32",
+   "metal hardware",
+   1.8
+  ],
+  [
+   "Caster lock RL/lock pin 3x32",
+   "metal hardware",
+   1.8
+  ],
+  [
+   "Caster lock RR/lock pin 3x32",
+   "metal hardware",
+   1.8
+  ],
+  [
+   "Battery straps/strap 2",
+   "rubber/straps/cables",
+   1.8
+  ],
+  [
+   "Battery straps/strap 3",
+   "rubber/straps/cables",
+   1.8
+  ],
+  [
+   "Caster arm FL/ball cup",
+   "printed structure (PLA)",
+   1.6
+  ],
+  [
+   "Caster arm FR/ball cup",
+   "printed structure (PLA)",
+   1.6
+  ],
+  [
+   "Caster arm RL/ball cup",
+   "printed structure (PLA)",
+   1.6
+  ],
+  [
+   "Caster arm RR/ball cup",
+   "printed structure (PLA)",
+   1.6
+  ],
+  [
+   "Pushrod FL/pushrod",
+   "printed structure (PLA)",
+   1.5
+  ],
+  [
+   "Pushrod FR/pushrod",
+   "printed structure (PLA)",
+   1.5
+  ],
+  [
+   "Pushrod RL/pushrod",
+   "printed structure (PLA)",
+   1.5
+  ],
+  [
+   "Pushrod RR/pushrod",
+   "printed structure (PLA)",
+   1.5
+  ],
+  [
+   "Shank FL/bearing knee a",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank FL/bearing knee b",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod FL/bearing tip",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod FL/bearing lug",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank FR/bearing knee a",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank FR/bearing knee b",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod FR/bearing tip",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod FR/bearing lug",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank RL/bearing knee a",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank RL/bearing knee b",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod RL/bearing tip",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod RL/bearing lug",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank RR/bearing knee a",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank RR/bearing knee b",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod RR/bearing tip",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Pushrod RR/bearing lug",
+   "metal hardware",
+   1.4
+  ],
+  [
+   "Shank FL/HW M3x12 shoulder bolt #legs14",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Crank FL/HW M3x12 shoulder bolt #legs13",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Shank FR/HW M3x12 shoulder bolt #legs29",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Crank FR/HW M3x12 shoulder bolt #legs28",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Shank RL/HW M3x12 shoulder bolt #legs44",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Crank RL/HW M3x12 shoulder bolt #legs43",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Shank RR/HW M3x12 shoulder bolt #legs59",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Crank RR/HW M3x12 shoulder bolt #legs58",
+   "metal hardware",
+   1.2
+  ],
+  [
+   "Thigh FL/knee spacer",
+   "printed structure (PLA)",
+   0.7
+  ],
+  [
+   "Thigh FR/knee spacer",
+   "printed structure (PLA)",
+   0.7
+  ],
+  [
+   "Thigh RL/knee spacer",
+   "printed structure (PLA)",
+   0.7
+  ],
+  [
+   "Thigh RR/knee spacer",
+   "printed structure (PLA)",
+   0.7
+  ],
+  [
+   "Hardware power/M2.5x8 SHCS #power8",
+   "metal hardware",
+   0.6
+  ],
+  [
+   "Hardware power/M2.5x8 SHCS #power9",
+   "metal hardware",
+   0.6
+  ],
+  [
+   "Hardware power/M2.5x8 SHCS #power10",
+   "metal hardware",
+   0.6
+  ],
+  [
+   "Hardware power/M2.5x8 SHCS #power11",
+   "metal hardware",
+   0.6
+  ],
+  [
+   "Hardware power/M2x12 SHCS #power1",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware power/M2x12 SHCS #power3",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware power/M2x12 SHCS #power5",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware power/M2x12 SHCS #power7",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame4",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame5",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame10",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame11",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame16",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame17",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame22",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware frame/M2x12 SHCS #frame23",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters0",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters1",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters2",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters3",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters4",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters5",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters6",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware casters/M2x12 SHCS #casters7",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware mantle/M2x12 SHCS #mantle0",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware mantle/M2x12 SHCS #mantle1",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware mantle/M2x12 SHCS #mantle2",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware mantle/M2x12 SHCS #mantle3",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Hardware mantle/M2x12 SHCS #mantle4",
+   "metal hardware",
+   0.5
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs0",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs1",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs2",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs3",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs4",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs5",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs6",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M2x8 SHCS #legs7",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/HW M3 nylock nut #legs12",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Shank FL/HW M3 nylock nut #legs14",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FL/HW M2x8 SHCS #legs8",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FL/HW M2x8 SHCS #legs9",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FL/HW M2x8 SHCS #legs10",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FL/HW M2x8 SHCS #legs11",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FL/HW M3 nylock nut #legs13",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs15",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs16",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs17",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs18",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs19",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs20",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs21",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M2x8 SHCS #legs22",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FR/HW M3 nylock nut #legs27",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Shank FR/HW M3 nylock nut #legs29",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FR/HW M2x8 SHCS #legs23",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FR/HW M2x8 SHCS #legs24",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FR/HW M2x8 SHCS #legs25",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FR/HW M2x8 SHCS #legs26",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank FR/HW M3 nylock nut #legs28",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs30",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs31",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs32",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs33",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs34",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs35",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs36",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M2x8 SHCS #legs37",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RL/HW M3 nylock nut #legs42",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Shank RL/HW M3 nylock nut #legs44",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RL/HW M2x8 SHCS #legs38",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RL/HW M2x8 SHCS #legs39",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RL/HW M2x8 SHCS #legs40",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RL/HW M2x8 SHCS #legs41",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RL/HW M3 nylock nut #legs43",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs45",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs46",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs47",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs48",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs49",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs50",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs51",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M2x8 SHCS #legs52",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh RR/HW M3 nylock nut #legs57",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Shank RR/HW M3 nylock nut #legs59",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RR/HW M2x8 SHCS #legs53",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RR/HW M2x8 SHCS #legs54",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RR/HW M2x8 SHCS #legs55",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RR/HW M2x8 SHCS #legs56",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Crank RR/HW M3 nylock nut #legs58",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Battery hatch/thumb knob",
+   "printed structure (PLA)",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power0",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power2",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power4",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power6",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power12",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power13",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power14",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware power/M2x8 SHCS #power15",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame0",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame1",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame2",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame3",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame6",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame7",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame8",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame9",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame12",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame13",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame14",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame15",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame18",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame19",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame20",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Hardware frame/M2x8 SHCS #frame21",
+   "metal hardware",
+   0.4
+  ],
+  [
+   "Thigh FL/knee washer",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Thigh FR/knee washer",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Thigh RL/knee washer",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Thigh RR/knee washer",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Hardware power/M2.5 heat-set insert #power8",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Hardware power/M2.5 heat-set insert #power9",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Hardware power/M2.5 heat-set insert #power10",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Hardware power/M2.5 heat-set insert #power11",
+   "metal hardware",
+   0.3
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power0",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power1",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power2",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power3",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power4",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power5",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power6",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power7",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power12",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power13",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power14",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware power/M2 heat-set insert #power15",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware mantle/M2 heat-set insert #mantle0",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware mantle/M2 heat-set insert #mantle1",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware mantle/M2 heat-set insert #mantle2",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware mantle/M2 heat-set insert #mantle3",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Hardware mantle/M2 heat-set insert #mantle4",
+   "metal hardware",
+   0.2
+  ],
+  [
+   "Thigh FL/HW M3 washer #legs12",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Shank FL/HW M3 washer #legs14",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Crank FL/HW M3 washer #legs13",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Thigh FR/HW M3 washer #legs27",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Shank FR/HW M3 washer #legs29",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Crank FR/HW M3 washer #legs28",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Thigh RL/HW M3 washer #legs42",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Shank RL/HW M3 washer #legs44",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Crank RL/HW M3 washer #legs43",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Thigh RR/HW M3 washer #legs57",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Shank RR/HW M3 washer #legs59",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Crank RR/HW M3 washer #legs58",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Caster lock FL/pull ring",
+   "printed structure (PLA)",
+   0.1
+  ],
+  [
+   "Caster lock FL/retaining clip",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Caster lock FR/pull ring",
+   "printed structure (PLA)",
+   0.1
+  ],
+  [
+   "Caster lock FR/retaining clip",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Caster lock RL/pull ring",
+   "printed structure (PLA)",
+   0.1
+  ],
+  [
+   "Caster lock RL/retaining clip",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Caster lock RR/pull ring",
+   "printed structure (PLA)",
+   0.1
+  ],
+  [
+   "Caster lock RR/retaining clip",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware power/M2.5 washer #power8",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware power/M2.5 washer #power9",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware power/M2.5 washer #power10",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware power/M2.5 washer #power11",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame4",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame5",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame10",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame11",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame16",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame17",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame22",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware frame/M2 nylock nut #frame23",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters0",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters1",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters2",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters3",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters4",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters5",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters6",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Hardware casters/M2 nylock nut #casters7",
+   "metal hardware",
+   0.1
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs0",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs1",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs2",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs3",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs4",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs5",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs6",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FL/HW M2 washer #legs7",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FL/HW M2 washer #legs8",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FL/HW M2 washer #legs9",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FL/HW M2 washer #legs10",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FL/HW M2 washer #legs11",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs15",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs16",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs17",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs18",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs19",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs20",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs21",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh FR/HW M2 washer #legs22",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FR/HW M2 washer #legs23",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FR/HW M2 washer #legs24",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FR/HW M2 washer #legs25",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank FR/HW M2 washer #legs26",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs30",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs31",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs32",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs33",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs34",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs35",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs36",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RL/HW M2 washer #legs37",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RL/HW M2 washer #legs38",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RL/HW M2 washer #legs39",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RL/HW M2 washer #legs40",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RL/HW M2 washer #legs41",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs45",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs46",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs47",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs48",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs49",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs50",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs51",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Thigh RR/HW M2 washer #legs52",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RR/HW M2 washer #legs53",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RR/HW M2 washer #legs54",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RR/HW M2 washer #legs55",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Crank RR/HW M2 washer #legs56",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power0",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power1",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power2",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power3",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power4",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power5",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power6",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power7",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power12",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power13",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power14",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware power/M2 washer #power15",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame0",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame1",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame2",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame3",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame4",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame5",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame6",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame7",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame8",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame9",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame10",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame11",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame12",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame13",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame14",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame15",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame16",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame17",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame18",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame19",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame20",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame21",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame22",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware frame/M2 washer #frame23",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters0",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters1",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters2",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters3",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters4",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters5",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters6",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware casters/M2 washer #casters7",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware mantle/M2 washer #mantle0",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware mantle/M2 washer #mantle1",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware mantle/M2 washer #mantle2",
+   "metal hardware",
+   0.0
+  ],
+  [
+   "Hardware mantle/M2 washer #mantle3",
+   "metal hardware",
+   0.0
+  ]
+ ]
+}
