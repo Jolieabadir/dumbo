@@ -4,6 +4,16 @@ Dumbo is a four-legged robot I built for Robotics Studio (MECE 4611, Columbia, F
 
 Project page with photos and video: https://www.jolieabadir.com/robotics-studio
 
+## Video
+
+The real robot doing tricks with the casters off (lowering to the floor, standing back up, pitching its body). Full clip: [`media/tricks_real.mp4`](media/tricks_real.mp4).
+
+<img src="media/tricks_real.gif" width="250" alt="Dumbo on a wood floor with its casters removed, lowering its body, standing back up and pitching forward and back">
+
+The simulation. Left: the fastest gait, a trot on the casters at 0.389 m/s. Right: the tricks, starting with a spin on the casters. Full clips: [`sim/media/trot_fastest_sim.mp4`](sim/media/trot_fastest_sim.mp4), [`sim/media/tricks_sim.mp4`](sim/media/tricks_sim.mp4).
+
+<img src="media/trot_sim.gif" width="400" alt="Simulated Dumbo trotting on its four ball casters in PyBullet"> <img src="media/tricks_sim.gif" width="400" alt="Simulated Dumbo doing labelled tricks in PyBullet: spin, sit, bow, push-ups and more">
+
 This repo holds the code for three parts of the project.
 
 ## What's here
